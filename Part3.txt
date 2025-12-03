@@ -1,0 +1,18 @@
+1)
+The Event Loop is the core mechanism in Node.js that allows it to perform non-blocking, asynchronous operations.
+It continuously cycles through phases, checking the call stack and executing callbacks from queues, enabling Node.js to handle many tasks efficiently using a single main thread.
+
+2)Libuv is a C library in node.js that helps perform non blocking tasks using event loop and thread pool
+
+3)Node.js uses event loops, and libuv thread pool , and OS to perform network tasks.
+
+4)Call stack is synchronous.
+Event Queue stores callbacks to be completed asynchronously.
+Event loop manages what goes in and out of event queue.
+
+5)Thread pool is the group of threads that can be used to excute tasks
+and its size is set by "UV_THREADPOOL_SIZE=8 ".
+
+6)non-blocking tasks: run asynchronously on event loop or thread pool so the main thread doesnt wait
+blocking tasks:is ran on the main thread.
+
